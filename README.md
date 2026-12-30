@@ -1,5 +1,7 @@
 # @ai-ecoverse/jev-omni.js
 
+![An owl looks at a cliff full of little lit doors, one of them brightest](https://raw.githubusercontent.com/ai-ecoverse/jev-omni.js/main/docs/hero.webp)
+
 [Jev-Omni](https://huggingface.co/akhilaaa3/Jev-Omni) decision classifier running in the browser on WebGPU, in the
 style of [kev.js](https://github.com/ai-ecoverse/kev.js). Supply a state, a question and 2–256 options, and get one
 probability per option from a single forward pass.
